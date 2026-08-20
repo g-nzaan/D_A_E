@@ -47,13 +47,13 @@ public class HelloApplication extends Application {
         btnResultado.setOnAction(event -> {
             try {
                 int salario = Integer.parseInt(tfSalario.getText());
-                double Resultado = salario * 1.07;
-                lblResultado.setText(String.valueOf(Resultado));
+                double Resultado = salario * 0.07;
+                lblResultado.setText(String.format("%.2f", Resultado));
 
                 if (salario < 12000) {
                     lblResultadoA.setText(String.valueOf(12000 * 0.10));
                 }
-                if (salario >= 12000 || salario <= 20000) {
+                if (salario >= 12000 && salario <= 20000) {
                     lblResultadoA.setText(String.valueOf(12000 * 0.05));
                 }
                 if (salario > 20000) {

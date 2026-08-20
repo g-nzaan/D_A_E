@@ -19,10 +19,12 @@ public class HelloApplication extends Application {
         root.setSpacing(15);
         root.setAlignment(Pos.TOP_CENTER);
 
-        Scene scene = new Scene(root,800,600);
+        Scene scene = new Scene(root, 800, 600);
         stage.setTitle("Estadística Descriptiva de Empleado/os");
         stage.setScene(scene);
         stage.show();
+
+        int n =
 
     }
 }

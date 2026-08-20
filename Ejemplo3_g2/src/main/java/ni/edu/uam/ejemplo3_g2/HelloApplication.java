@@ -53,10 +53,10 @@ public class HelloApplication extends Application {
                 if (salario < 12000) {
                     lblResultadoA.setText(String.valueOf(12000 * 0.10));
                 }
-                if (salario >= 12000 && salario <= 20000) {
+                else if (salario >= 12000 && salario <= 20000) {
                     lblResultadoA.setText(String.valueOf(12000 * 0.05));
                 }
-                if (salario > 20000) {
+                else if (salario > 20000) {
                     lblResultadoA.setText(String.valueOf(12000 * 0.03));
                 }
             } catch (NumberFormatException e){}

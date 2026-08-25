@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.ej14colabanco.HelloController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Cola de banco"/>
+    <Button text="Generar turno" onAction="#generar"/>
+    <Button text="Llamar turno" onAction="#llamar"/>
+    <Button text="Mostrar siguiente" onAction="#siguiente"/>
+    <Button text="Clientes pendientes" onAction="#pendientes"/>
+    <Label fx:id="lblResultado" text="Sin turnos" alignment="CENTER" wrapText="true"/>
+</VBox>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="320.0" prefWidth="300.0" spacing="12.0" style="-fx-background-color: #FFFAF0;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.registropaciente.LoginController">
+    <children>
+        <Label text="Inicio de Sesión" textFill="DARKGOLDENROD">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Label>
+        <VBox alignment="CENTER_LEFT" spacing="5.0">
+            <children>
+                <Label text="Usuario:" textFill="#333333" />
+                <TextField fx:id="txtUsuario" promptText="Ingrese su usuario" />
+            </children>
+        </VBox>
+        <VBox alignment="CENTER_LEFT" spacing="5.0">
+            <children>
+                <Label text="Contraseña:" textFill="#333333" />
+                <PasswordField fx:id="txtPassword" promptText="Ingrese su contraseña" />
+            </children>
+        </VBox>
+        <Label fx:id="lblError" textFill="RED" wrapText="true" />
+        <Button fx:id="btnIngresar" mnemonicParsing="false" onAction="#onIngresarClick" prefWidth="100.0" style="-fx-background-color: #BDB76B; -fx-text-fill: white;" text="Ingresar" />
+    </children>
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+</VBox>

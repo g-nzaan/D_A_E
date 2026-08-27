@@ -2,6 +2,7 @@ module ni.edu.uam.registropaciente {
     requires javafx.controls;
     requires javafx.fxml;
     requires static lombok;
+    requires java.desktop;
 
 
     opens ni.edu.uam.registropaciente to javafx.fxml;

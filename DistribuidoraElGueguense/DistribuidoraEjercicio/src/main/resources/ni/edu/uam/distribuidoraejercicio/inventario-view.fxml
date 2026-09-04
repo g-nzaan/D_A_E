@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.distribuidoraejercicio.controllers.InventarioController">
+
+
+    <MenuBar>
+        <Menu text="Archivo">
+            <MenuItem accelerator="Shortcut+N" onAction="#nuevo" text="Nuevo" />
+            <MenuItem onAction="#limpiar" text="Limpiar" />
+            <MenuItem accelerator="Shortcut+Q" onAction="#salir" text="Salir" />
+        </Menu>
+        <Menu text="Producto">
+            <MenuItem accelerator="Shortcut+G" onAction="#guardar" text="Guardar" />
+            <MenuItem onAction="#editarProducto" text="Editar" />
+            <MenuItem onAction="#eliminarProducto" text="Eliminar" />
+        </Menu>
+    </MenuBar>
+
+    <ToolBar>
+        <Button onAction="#nuevo" text="Nuevo" />
+        <Button onAction="#guardar" text="Guardar" />
+        <Button onAction="#editarProducto" text="Editar" />
+        <Button onAction="#eliminarProducto" text="Eliminar" />
+    </ToolBar>
+
+    <HBox spacing="10">
+        <VBox.margin>
+            <Insets bottom="10" left="10" right="10" top="10" />
+        </VBox.margin>
+        <VBox spacing="5">
+            <Label text="Código:" />
+            <TextField fx:id="txtCodigo" promptText="Ej. P01" />
+        </VBox>
+        <VBox spacing="5">
+            <Label text="Nombre:" />
+            <TextField fx:id="txtNombre" promptText="Nombre producto" />
+        </VBox>
+        <VBox spacing="5">
+            <Label text="Categoría:" />
+            <TextField fx:id="txtCategoria" promptText="Categoría" />
+        </VBox>
+        <VBox spacing="5">
+            <Label text="Precio (C$):" />
+            <TextField fx:id="txtPrecio" promptText="0.0" />
+        </VBox>
+        <VBox spacing="5">
+            <Label text="Existencia:" />
+            <TextField fx:id="txtExistencia" promptText="0" />
+        </VBox>
+    </HBox>
+
+    <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="100" text="Código" />
+            <TableColumn fx:id="colNombre" prefWidth="200" text="Nombre" />
+            <TableColumn fx:id="colCategoria" prefWidth="150" text="Categoría" />
+            <TableColumn fx:id="colPrecio" prefWidth="100" text="Precio (C$)" />
+            <TableColumn fx:id="colExistencia" prefWidth="100" text="Existencia" />
+        </columns>
+        <VBox.margin>
+            <Insets left="10" right="10" />
+        </VBox.margin>
+    </TableView>
+
+    <Label fx:id="lblEstado" style="-fx-font-weight: bold;" text="Sistema iniciado correctamente.">
+        <VBox.margin>
+            <Insets bottom="10" left="10" right="10" />
+        </VBox.margin>
+    </Label>
+</VBox>

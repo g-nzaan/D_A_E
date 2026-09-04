@@ -47,5 +47,6 @@ public class LoginController {
         } else {
             lblError.setText("Usuario o contraseña incorrectos");
         }
+
     }
 }

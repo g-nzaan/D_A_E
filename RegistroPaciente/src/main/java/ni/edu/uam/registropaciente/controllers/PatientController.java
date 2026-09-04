@@ -8,8 +8,11 @@ import javafx.scene.control.ListView;
 import javafx.scene.control.RadioButton;
 import javafx.scene.control.TextField;
 import javafx.scene.control.ToggleGroup;
+import javafx.scene.image.Image;
 import ni.edu.uam.registropaciente.dao.PatientDAO;
 import ni.edu.uam.registropaciente.models.Patient;
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 
 public class PatientController {
 
@@ -49,6 +52,8 @@ public class PatientController {
         lvPacientes.setItems(listaReactivaPacientes);
         lvPacientes.setVisible(false);
     }
+
+
 
     @FXML
     protected void agregarOnClick() {
